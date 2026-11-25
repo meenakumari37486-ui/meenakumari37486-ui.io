@@ -1,4 +1,5 @@
 # meenakumari37486-ui.io
-Portfolio Project using HTML5, CSS and GitHub Actions and CI &amp; CD pipeline
 
-Live (http://127.0.0.1:5500/proj/meenakumari37486-ui.io/index.html)
+Portfolio project using HTML5 and CSS and GitHub Actions CI&CD pipeline
+
+[Live](https://bhavan112.github.io/meenakumari37486-ui.io/)
